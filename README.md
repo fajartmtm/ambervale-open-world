@@ -1,5 +1,11 @@
 # ☀️ Ambervale — The Sundial Valley
 
+[![make.fun Bounty](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![Bounty Rank](https://make.fun/badge/best-open-world-game-20261224-0000/fajartmtm/ambervale-open-world/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+[![Bounty Reward](https://make.fun/badge/best-open-world-game-20261224-0000/fajartmtm/ambervale-open-world/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
+Bounty page: [https://make.fun/bounty/best-open-world-game-20261224-0000](https://make.fun/bounty/best-open-world-game-20261224-0000)
+
 An original, warm-lit open-world exploration, crafting, and trading adventure built as a **100% self-contained single HTML file** (`index.html`) with zero external dependencies, zero third-party libraries, and zero copyrighted assets. Every visual sprite, atmospheric lighting layer, ambient soundscape, and acoustic music track is procedurally rendered and synthesized directly in the browser.
 
 ---
